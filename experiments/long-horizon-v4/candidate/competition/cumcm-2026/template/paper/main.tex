@@ -1,0 +1,42 @@
+% 项目自制、可替换的 CUMCM 2026 XeLaTeX 母版；不是官方 LaTeX 模板。
+\documentclass[UTF8,zihao=-4,a4paper]{ctexart}
+\usepackage[left=2.5cm,right=2.5cm,top=2.6cm,bottom=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,bm,booktabs,tabularx,longtable}
+\usepackage{graphicx,subcaption,float,xcolor,siunitx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[backend=biber,style=gb7714-2015]{biblatex}
+\addbibresource{references.bib}
+
+\definecolor{ModelBlue}{HTML}{2F5597}
+\definecolor{ModelOrange}{HTML}{C55A11}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\linespread{1.22}
+\pagestyle{plain}
+\sisetup{detect-all,group-separator={,}}
+\newcommand{\AIUsed}[1]{\par\medskip\noindent\textbf{AI工具使用声明}\par\noindent #1\par\medskip}
+% Run 工作副本在载入母版前提供题目和关键词；这里的默认值只保证母版可独立验收。
+\providecommand{\PaperTitle}{待替换：论文题目}
+\providecommand{\PaperKeywords}{待替换；关键词}
+
+\begin{document}
+\begin{center}
+  {\zihao{2}\bfseries \PaperTitle\par}
+\end{center}
+
+\begin{abstract}
+\input{abstract.tex}
+
+\textbf{关键词：}\PaperKeywords
+\end{abstract}
+\newpage
+\label{paperbody:first}
+
+% 母版只固定格式。正文栏目必须由题目的决策问题与论证依赖决定。
+\input{body.tex}
+
+\input{disclosure.tex}
+
+\printbibliography[title={参考文献}]
+\label{paperbody:last}
+\end{document}

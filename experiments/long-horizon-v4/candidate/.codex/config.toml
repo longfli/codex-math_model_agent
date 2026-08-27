@@ -1,0 +1,8 @@
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 6
+
+# 6 是每个顶层 owner 会话的普通子任务容量上限，不是任务数量目标。
+# 科学阶段 Director 只创建深入/验证角色；paper-phase 解锁后还可创建论文整合、视觉论证和按需提交审查事件角色。
+# Open 与 Supervisor 各只管理自己的一层有界科学贡献者；论文整合与视觉负责人各同时至多一个有界生产贡献者。
+# 子角色继承所属 owner 回合的真实能力；RUN 授权、owner CURRENT/REQUEST 可见边界和现实可用性仍须分别核对。

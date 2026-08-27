@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop Modeling Representation"
+  short_description: "Represent, formalize, derive, and compare modeling ideas"
+  default_prompt: "Use $develop-modeling-representation to improve this problem representation or derivation."

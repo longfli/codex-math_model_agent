@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Contest Visual Argument"
+  short_description: "Create scientifically faithful competition-paper figures"
+  default_prompt: "Use $design-contest-visual-argument to design and audit this paper figure from the frozen scientific handoff."

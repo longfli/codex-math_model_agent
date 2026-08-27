@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand and Synthesize Modeling Direction"
+  short_description: "Reconstruct and fairly synthesize a developed cross-owner object"
+  default_prompt: "Use $understand-and-synthesize-modeling-direction for this frozen object and affected whole-problem decision."

@@ -1,0 +1,26 @@
+---
+name: revise-modeling-state
+description: Propagate a substantive change in a modeling assumption, definition, input, representation, data transformation, model, result or claim to its actual current downstream users. Use when old artifacts may have become stale; do not use for cosmetic edits or build a global dependency graph.
+---
+
+# Revise Modeling State
+
+Use this only after a real upstream scientific change or discovered mismatch.
+
+1. State exactly what changed, why, its scope and the old judgment it replaces or limits.
+2. Update only the current cut and science objects the role owns. The Director may update Decision Questions, its Working Solutions, Understanding/Synthesis versions, lineage and Dossier routes, but may only mark another owner's Direction basis or specific Cut stale and request re-alignment—not revise that research region. Open、Supervisor 与 Deep/Verifier各自维护自己 Direction 的自然制品 basis，并在跨角色语义变化时冻结新的 Cut version；bounded contributor 只返回 mismatch。Never silently mutate a frozen Cut or conflate Direction ID, Cut version, candidate version and native-message identity.
+3. Before text search, ask whether the change altered the real object, objective, observation meaning, scale, assumption or comparison standard. If so, use the original subproblem dependencies and current claims to test whether conclusions still hold even without a shared variable name.
+4. Locate concrete current users through explicit routes and targeted `rg`: model notes, data transformations, code, important runs, underlying diagnostic outputs, inspected figures/tables, numbers, subproblem conclusions and claims. A saved view remains valid only on the object, transformation, comparison basis and code/output chain that generated it; do not keep routing an attractive old figure after its scientific basis changes.
+5. Judge each direct user as still valid, pending review, requiring rerun, replaced or currently unusable, with a short reason. Do not mark everything stale by default.
+6. Continue one dependency layer at a time only where the changed object is actually used. Leave unresolved impact and the safest current baseline visible.
+7. Before leaving revision, name which owned Cuts/candidates/claims/actions survive, narrow, reopen or become undecidable. Preserve the source of any transferred component and invalidate comparisons that relied on the pre-transfer object; changed frozen content requires a new Cut or candidate version, not a Direction version. Preserve the prior disposition's scope, decisive assumptions, affected problem outputs/downstream dependencies and reopening condition so later subquestions can reopen it without reading all Directions. Whether the transfer changes whole-problem candidate identity or triggers a high-impact workspace belongs to `RESEARCH_DIRECTOR.md`.
+
+If the change was prompted by stable residual structure, cross-window/branch/observation migration, non-identifiability, a missing forward interface or a shared failure ancestor, propagate more than the narrowed claim. Keep the exact decision-bearing output route current and carry the representation tension to the direct scientific owner; otherwise an anomaly can disappear into a limitation while every downstream object continues to share its cause. When the tension has a real object and possible problem-level consequence but no mature action or exit, propagate the anomaly, missing connection and the executable incubation action most likely to clarify or advance it rather than declaring a blocker. Cost is secondary to scientific leverage unless an explicit resource horizon or risk applies. After incubation, promotion as a challenge requires an executable heterogeneous action or exact missing interface, the possible problem-level consequence and a negative/non-identifiable exit. If those links still do not form, preserve the limited contact and do not silently count it as resolved at freeze.
+
+Treat every affected owner or child as a downstream user of a specific science object/version. The Director updates relevant REQUESTs and sends native follow-ups; for Open/Supervisor it freezes a per-object realignment artifact and sends its identity/route with the new visible basis, never a blanket reset. Recipients mark affected Direction/Submission/Understanding/Synthesis and child work stale, update only their owned files and notify active children. Until acknowledged, old returns remain older-basis evidence. Updating a file alone is not propagation.
+
+If a lower role first discovers the mismatch, it records exact scope and source in RESULT and informs its direct parent. Open or Supervisor records a top-level mismatch in CURRENT and, when Director action is required, sends a new exchange referencing the affected basis. No role edits another owner's current cut. Propagate one ownership edge at a time; do not create a universal role or artifact dependency registry.
+
+Do not build a universal dependency registry. If targeted search repeatedly misses consequential users in real Runs, preserve the failures and then consider a narrower mechanical check.
+
+Scientific revision may preserve, narrow, replace or reopen a candidate. Late time can justify retaining an older still-defensible baseline while investigating a new revision, but a known-invalid artifact cannot support a stronger claim.

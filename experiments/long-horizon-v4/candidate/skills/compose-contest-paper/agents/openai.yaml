@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compose Contest Paper"
+  short_description: "Compile frozen modeling results into a rigorous contest paper"
+  default_prompt: "Use $compose-contest-paper to turn the frozen PREWRITE handoff into a coherent competition-paper argument without changing scientific facts."

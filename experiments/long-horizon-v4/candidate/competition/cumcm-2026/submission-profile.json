@@ -1,0 +1,58 @@
+{
+  "profileId": "cumcm-2026-project-draft",
+  "status": "project-owned-replaceable",
+  "rulesAsOf": "2026-08-03",
+  "officialFormatUrl": "https://www.mcm.edu.cn/upload_cn/node/775/cQMeL0YY905244c8bd4b9af832f1699446d8385e.pdf",
+  "officialAiPolicyUrl": "https://www.cmathc.org.cn/mcm/tz/602.html",
+  "paperOutputModes": {
+    "default": "body-evaluation",
+    "body-evaluation": {
+      "endsAtBibliography": true,
+      "allowAppendix": false,
+      "requiresSupportPackage": false
+    },
+    "competition-delivery": {
+      "endsAtBibliography": false,
+      "allowAppendix": true,
+      "requiresSupportPackage": true
+    }
+  },
+  "paper": {
+    "preferredFormat": "pdf",
+    "maxBytes": 20971520,
+    "maxBodyPages": 30,
+    "abstractMaxPagesInPrinciple": 1,
+    "firstPageMustContain": ["摘要", "关键词"],
+    "forbidTableOfContents": true,
+    "aiStatementBeforeBibliography": true,
+    "aiStatement": {
+      "purposePlaceholder": "【待替换：简要用途，如语言润色、代码调试等】",
+      "modes": {
+        "body-evaluation": {
+          "prefix": "本参赛队在竞赛过程中使用了AI工具，主要用于",
+          "suffix": "。",
+          "mentionsSupportPackage": false
+        },
+        "competition-delivery": {
+          "prefix": "本参赛队在竞赛过程中使用了AI工具，主要用于",
+          "suffix": "，详细使用情况见支撑材料。",
+          "mentionsSupportPackage": true
+        }
+      }
+    },
+    "anonymousPatterns": ["学校名称", "所在学校", "参赛队员", "学生姓名", "学生学号", "指导教师", "指导老师"]
+  },
+  "support": {
+    "archiveFormats": ["zip", "rar"],
+    "maxBytes": 20971520,
+    "requiredManifest": "support/FILELIST.md",
+    "requiredAiDetailSource": "support/ai-usage.tex",
+    "requiredAiDetailPdf": "outputs/AI工具使用详情.pdf"
+  },
+  "build": {
+    "engine": "xelatex",
+    "bibliography": "biber",
+    "bibliographyStyle": "gb7714-2015",
+    "render": "pdftoppm"
+  }
+}

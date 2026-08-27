@@ -1,0 +1,4 @@
+interface:
+  display_name: "Checkpoint Modeling State"
+  short_description: "Preserve and recover the current scientific state"
+  default_prompt: "Use $checkpoint-modeling-state to checkpoint or recover this modeling Run."

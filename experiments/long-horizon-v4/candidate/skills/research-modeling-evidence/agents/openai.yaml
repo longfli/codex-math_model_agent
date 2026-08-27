@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Modeling Evidence"
+  short_description: "Find, read, compare, and use modeling evidence"
+  default_prompt: "Use $research-modeling-evidence to investigate this modeling question or open contact."

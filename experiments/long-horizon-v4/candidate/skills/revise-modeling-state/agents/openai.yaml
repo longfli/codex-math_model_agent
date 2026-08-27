@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revise Modeling State"
+  short_description: "Propagate substantive modeling changes downstream"
+  default_prompt: "Use $revise-modeling-state to update downstream scientific state after this change."

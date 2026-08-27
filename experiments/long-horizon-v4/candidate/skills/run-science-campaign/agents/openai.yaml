@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Science Campaign"
+  short_description: "Keep an authorized modeling owner scientifically active"
+  default_prompt: "Use $run-science-campaign to start or resume this Run science campaign."

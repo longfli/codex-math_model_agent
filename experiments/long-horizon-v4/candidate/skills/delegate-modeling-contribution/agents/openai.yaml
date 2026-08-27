@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delegate Modeling Contribution"
+  short_description: "Obtain a bounded independently checkable contribution"
+  default_prompt: "Use $delegate-modeling-contribution to request and assess this bounded contribution."

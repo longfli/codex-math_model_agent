@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Model Execution"
+  short_description: "Run and interpret claim-relevant modeling work"
+  default_prompt: "Use $verify-model-execution to plan, run, and interpret this modeling execution."
